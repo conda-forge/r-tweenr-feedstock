@@ -3,7 +3,7 @@
 
 package:
   name: r-tweenr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: efabe512a45d653787ba40f87f3e23add4037f88573a102fa9ac7a5ff43c8cbe
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
